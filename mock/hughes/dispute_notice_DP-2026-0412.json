@@ -1,0 +1,27 @@
+{
+  "_mock": "MOCK DOCUMENT. Created by the Smart Disputer team for a hackathon demo. Not part of the Keane & Keith synthetic data pack. In the pack Hannah paid by bank transfer; the demo assumes the final balance went through a card reader.",
+  "dispute_ref": "DP-2026-0412",
+  "status": "open",
+  "opened_date": "2026-12-02",
+  "respond_by": "2026-12-16",
+  "merchant": {
+    "name": "HUGHES BUILD & RENOVATE",
+    "client_folder": "clients/hughes"
+  },
+  "cardholder": {
+    "name": "Hannah Osei"
+  },
+  "charge": {
+    "date": "2026-11-17",
+    "amount": "1320.00",
+    "currency": "GBP",
+    "reference": "S CROYDON EXT"
+  },
+  "reason": "Service not as described or defective",
+  "cardholder_statement": "Builder's work left my shower leaking. He refused to fix it or refund me.",
+  "withdrawn_from_next_payout": {
+    "disputed_amount": "1320.00",
+    "dispute_fee": "20.00",
+    "currency": "GBP"
+  }
+}
