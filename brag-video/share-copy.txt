@@ -1,0 +1,1 @@
+Smart Disputer reads an accounting firm's own emails and bank feed, builds the evidence for a card dispute, flags the message that hurts the client, and checks every quote word for word before the accountant decides. Built on n8n Cloud with Claude, on Keane & Keith synthetic data: github.com/rashad-h/smart-disputer
