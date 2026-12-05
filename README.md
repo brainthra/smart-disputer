@@ -105,18 +105,6 @@ Two disputes, back to back:
 | 3. UI | Dispute list, case view, Approve button, citation links to source evidence | Renders the agent's JSON for both cases |
 | 4. Pitch + glue | Agree the JSON contract between 2 and 3 first, then deck, demo script, rehearsals; Stripe webhook if time allows | A 3-minute demo that runs end to end |
 
-## Rough timeline
-
-| Time | Milestone |
-|---|---|
-| 0:00–0:30 | Agree the data shapes and the agent's output JSON. Everyone starts in parallel. |
-| 0:30–2:30 | Build: data, agent and UI against the agreed shapes |
-| 2:30–3:30 | Wire the agent into the UI and run both demo cases end to end |
-| 3:30–4:30 | Polish, fix demo-breaking bugs, rehearse the pitch |
-| Last 30 min | Feature freeze. Rehearse only. |
-
-More detail in [`docs/`](docs/).
-
 ## Status
 
 Idea and planning stage. Implementation has not started.
