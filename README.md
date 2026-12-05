@@ -1,4 +1,4 @@
-# Receipts
+# Smart Disputer
 
 > **An AI dispute agent for service businesses — where the proof is a conversation, not a tracking number.**
 
@@ -24,7 +24,7 @@ Generic tools can't read any of that, and they don't understand how a service bu
 
 ## The idea
 
-Receipts connects to the tools a service business already uses. When a dispute arrives, it:
+Smart Disputer connects to the tools a service business already uses. When a dispute arrives, it:
 
 1. **Understands** the reason code *and* what is really going on, using the business's own policies and terms.
 2. **Investigates** across bookings, messages, documents and payment history.
@@ -44,7 +44,7 @@ Backup vertical: home services and contractors (signed estimates, change orders,
 
 ## Why context matters: service-business dispute patterns
 
-| What the bank sees | What's often really happening | Evidence Receipts looks for |
+| What the bank sees | What's often really happening | Evidence Smart Disputer looks for |
 |---|---|---|
 | Duplicate charge | A deposit plus the final balance look like two charges | Invoice showing the split; the deposit policy the client accepted |
 | Service not provided | No-show or late-cancellation fee | Booking record, SMS reminders, timestamped cancellation-policy acceptance |
@@ -56,7 +56,7 @@ Backup vertical: home services and contractors (signed estimates, change orders,
 
 ## The decision layer
 
-Receipts doesn't fight every dispute. For each case it estimates:
+Smart Disputer doesn't fight every dispute. For each case it estimates:
 
 ```
 expected value = P(win) × amount − dispute fees − time cost − relationship cost
@@ -77,20 +77,43 @@ Two disputes, back to back:
 1. **$1,800 "not as described"** on a treatment package. The agent finds the signed consent form, the check-in record and a follow-up text from the client saying they love the results. Recommendation: **fight**, with a cited evidence packet.
 2. **$45 late-cancellation fee** dispute. Recommendation: **refund**, because fighting it isn't worth the cost.
 
-## Hackathon scope
+## Hackathon scope (half day, team of 4)
 
 **Must have**
-- A Stripe test-mode dispute triggers the agent
-- Mock data sources: booking records, a message thread, a consent PDF, photos
-- Fight / partial refund / accept decision with the expected-value math
-- Cited rebuttal and evidence packet
-- Approval screen
+- Two seeded disputes for one fictional med spa (the demo cases above)
+- Mock data sources: booking records, a message thread, a consent form, photos, payment history
+- Business profile: policies, deposit rules, packages
+- Agent that investigates, decides fight / partial refund / accept with the expected-value math, and drafts a cited rebuttal
+- One screen: dispute list → recommendation, math, evidence and draft → Approve button
 
-**Nice to have**
+**Only if time allows**
+- Trigger from a real Stripe test-mode dispute webhook
 - Prevention insights panel
 - Redaction of sensitive data
-- Submitting evidence back through the Stripe API
-- Business onboarding flow
+
+**Cut for today**
+- Real integrations (booking systems, Gmail, SMS)
+- Submitting evidence back to Stripe
+- Learning from outcomes, onboarding flow
+
+## Team split
+
+| Person | Owns | Done when |
+|---|---|---|
+| 1. Data | Fictional med spa: business profile, two dispute cases, booking JSON, message thread, consent form, photos | Both demo cases have all the evidence they need, plus one "missing evidence" case |
+| 2. Agent | LLM pipeline: classify → investigate with tools over the mock data → decide → draft with citations | Given a dispute ID, returns structured JSON: decision, math, evidence list, rebuttal |
+| 3. UI | Dispute list, case view, Approve button, citation links to source evidence | Renders the agent's JSON for both cases |
+| 4. Pitch + glue | Agree the JSON contract between 2 and 3 first, then deck, demo script, rehearsals; Stripe webhook if time allows | A 3-minute demo that runs end to end |
+
+## Rough timeline
+
+| Time | Milestone |
+|---|---|
+| 0:00–0:30 | Agree the data shapes and the agent's output JSON. Everyone starts in parallel. |
+| 0:30–2:30 | Build: data, agent and UI against the agreed shapes |
+| 2:30–3:30 | Wire the agent into the UI and run both demo cases end to end |
+| 3:30–4:30 | Polish, fix demo-breaking bugs, rehearse the pitch |
+| Last 30 min | Feature freeze. Rehearse only. |
 
 More detail in [`docs/`](docs/).
 
