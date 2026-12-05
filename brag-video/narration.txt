@@ -1,0 +1,5 @@
+Sam is a builder. A customer has opened a card dispute for thirteen hundred and twenty pounds, over a leaking upstairs shower. Sam only built her ground-floor extension, so he asked his accountant, Fiona, to sort it.
+Run one uses only the real Keane and Keith pack files: Sam's emails and his bank feed. The agent finds the payment, the sign-off, and the customer's own thank-you. Three of five. With no signed scope, it says: I can't tell from these records. It won't recommend fighting, and asks Sam for the agreement instead.
+Run two adds the contract and the WhatsApp chat. Same workflow, no code change. The agent finds a line that hurts Sam: I'll take a look at the shower. It explains why, and asks Sam one question instead of guessing. Sam answers: no, just looked with a torch.
+Fiona now sees: fight, five of five. Every quote names its source file, real or mocked, and a code step checks each one word for word. Fiona approves, and the decision lands on her live dashboard.
+The emails and bank lines are real pack data. The card dispute, contract and chat are mock data, and labelled. Next: the same checklist telling Sam when to settle instead.

@@ -2,3 +2,11 @@
 node_modules/
 .env*
 !.env.example
+
+# video build intermediates
+brag-video/work/
+brag-video/seg/
+brag-video/walk2/
+brag-video/walk.mp4
+brag-video/narration.aiff
+brag-video/check*.jpg
